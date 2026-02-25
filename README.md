@@ -38,29 +38,55 @@ Testes negativos de criação (API apresenta instabilidade eventual – erro 500
 
 Cenários dependentes de estado prévio inconsistente
 
+Documentação
+
+- [Testes Manuais](./docs/testes-manuais.md)
+
 Arquitetura do Projeto
 cypress/
+
  ├── e2e/
+ 
  │   ├── auth/
+ 
  │   │   └── auth.cy.js
+ 
  │   ├── booking/
+ 
  │   │   ├── create-booking.cy.js
+ 
  │   │   ├── get-booking.cy.js
+ 
  │   │   ├── update-booking.cy.js
+ 
  │   │   └── delete-booking.cy.js
+ 
  │   └── regression.cy.js
+ 
  │
+ 
  ├── fixtures/
+ 
  │   ├── booking-valid.json
+ 
  │   ├── booking-invalid.json
+ 
  │   └── credentials.json
+ 
  │
+ 
  ├── support/
+ 
  │   ├── commands.js
+ 
  │   └── e2e.js
+ 
  │
+ 
  └── api/
+ 
      └── routes.js
+     
 
 Organização
 
